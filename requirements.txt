@@ -1,2 +1,4 @@
 streamlit
-marp-cli
+# Note: `@marp-team/marp-cli` is a Node (npm) package — don't install via pip.
+# To build the presentation or PPTX, use `npx @marp-team/marp-cli` or install globally:
+#   npm install -g @marp-team/marp-cli

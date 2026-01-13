@@ -10,6 +10,19 @@ Requirements
 streamlit
 ```
 
+Note: `@marp-team/marp-cli` is a Node.js tool, not a Python package. To build the Marp presentation or generate PPTX files, install/run via npm or npx:
+
+```bash
+# install globally
+npm install -g @marp-team/marp-cli
+
+# or use npx (no install required):
+npx @marp-team/marp-cli Tree_Actions_Presentation.md --html -o Tree_Actions_Presentation.html
+
+# For editable PPTX (experimental, requires LibreOffice):
+npx @marp-team/marp-cli Tree_Actions_Presentation.md --pptx --pptx-editable -o Tree_Actions_Presentation.pptx
+```
+
 Option A — Deploy to Hugging Face Spaces (recommended)
 1. Create a GitHub repo or use an existing one and push this project.
 2. In Hugging Face, create a new Space, choose `Streamlit` as SDK, connect your GitHub repo or import from the repo URL.
